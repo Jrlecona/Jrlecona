@@ -2,7 +2,7 @@
 
 **Senior Software Engineer | Software & Cloud Architecture | .NET | AWS & Azure**
 
-I'm a Senior Software Engineer with 13+ years of experience delivering enterprise applications, backend services, and cloud-based solutions, including 3+ years of technical leadership.
+I'm a Senior Software Engineer with 15+ years of experience delivering enterprise applications, backend services, and cloud-based solutions, including 4+ years of technical leadership.
 
 My experience spans the full software development lifecycle, from solution design and implementation to cloud integration, modernization, and CI/CD. I focus on building reliable, maintainable, and scalable systems while deepening my expertise in software and cloud architecture.
 
