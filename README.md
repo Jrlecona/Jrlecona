@@ -16,19 +16,21 @@ My experience spans the full software development lifecycle, from solution desig
 
 ## Technology Stack
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+**Backend Development**
 
-| Area | Technologies |
-| --- | --- |
-| Backend | C#, .NET, ASP.NET Core, Java, Node.js |
-| Frontend | Angular, React, TypeScript, JavaScript, Blazor |
-| Cloud & DevOps | AWS, Azure, Docker, CI/CD, Infrastructure as Code |
-| Data & Messaging | SQL Server, PostgreSQL, Oracle, Redis, RabbitMQ, Azure Service Bus, Amazon SQS |
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square) ![Java](https://img.shields.io/badge/Java-E67E00?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square)
+
+**Frontend Development**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square) ![React](https://img.shields.io/badge/React-282C34?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-A88700?style=flat-square) ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
+
+**Databases & Messaging**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-E66A00?style=flat-square) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square) ![Azure Service Bus](https://img.shields.io/badge/Azure_Service_Bus-0078D4?style=flat-square) ![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=flat-square)
 
 ## Selected Projects
 
